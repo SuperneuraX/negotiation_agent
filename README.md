@@ -28,12 +28,12 @@ The "Walk-Away" Protocol: As the round limit approaches, the agent executes a fi
 📦 Installation & Setup
 1. Clone the Repository
 Bash
-git clone https://github.com/yourname/ai-negotiation-agent.git
+git clone
 cd ai-negotiation-agent
-2. Install Dependencies
+3. Install Dependencies
 Bash
 pip install -r requirements.txt
-3. Configure Ollama
+4. Configure Ollama
 Ensure you have Ollama installed and the Llama3 model pulled:
 
 Bash
